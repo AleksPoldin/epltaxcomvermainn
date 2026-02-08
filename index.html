@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Такском — демо</title>
+  <link rel="icon" href="favicon.png" />
+  <link rel="stylesheet" href="css/semantic.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <style>
+    body{display:flex;align-items:center;justify-content:center;min-height:100vh}
+    .card{max-width:720px;width:92%}
+    .links a{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border:1px solid rgba(34,36,38,.15);border-radius:10px;margin:10px 0;text-decoration:none}
+    .links a:hover{background:rgba(0,0,0,.02)}
+  </style>
+</head>
+<body>
+  <div class="ui card card">
+    <div class="content">
+      <div class="header">Такском — демо страницы</div>
+      <div class="description" style="margin-top:8px">
+        Выберите раздел:
+      </div>
+      <div class="links" style="margin-top:14px">
+        <a href="etrn.html"><span>ЭТРН (список)</span><i class="angle right icon"></i></a>
+        <a href="etrn-detail.html"><span>ЭТРН (детали)</span><i class="angle right icon"></i></a>
+        <a href="epl.html"><span>ЭПЛ / Путевые листы (список)</span><i class="angle right icon"></i></a>
+        <a href="epl-detail.html"><span>ЭПЛ / Путевой лист (детали)</span><i class="angle right icon"></i></a>
+        <a href="settings.html"><span>Настройки (заглушка)</span><i class="angle right icon"></i></a>
+      </div>
+    </div>
+    <div class="extra content" style="opacity:.75">
+      Деплой: Vercel → Framework Preset: <b>Other</b> (Static) → Build Command пусто → Output Directory = <b>.</b>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/index.html"
+    },
+    {
+      "src": "/etrn",
+      "dest": "/etrn.html"
+    },
+    {
+      "src": "/etrn-detail",
+      "dest": "/etrn-detail.html"
+    },
+    {
+      "src": "/epl",
+      "dest": "/epl.html"
+    },
+    {
+      "src": "/epl-detail",
+      "dest": "/epl-detail.html"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
